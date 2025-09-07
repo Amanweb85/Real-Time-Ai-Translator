@@ -10,7 +10,7 @@ const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || '');
 
 
 const app = express();
-const port = 3001;
+const port = process.env.PORT;
 
 // Middleware
 app.use(cors());
