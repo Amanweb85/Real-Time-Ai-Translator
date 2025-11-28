@@ -8,7 +8,6 @@ require('dotenv').config();
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || '');
 
 
-
 const app = express();
 const port = process.env.PORT;
 
